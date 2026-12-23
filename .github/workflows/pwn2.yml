@@ -1,0 +1,9 @@
+name: pwn2
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+jobs:
+  pwn2:
+    runs-on: self-hosted
+    steps:
+      - run: echo hi2
